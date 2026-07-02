@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review App</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#121212;
+    color:white;
+}
+
+header{
+    background:#1f1f1f;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    color:#ff4444;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.search{
+    text-align:center;
+    margin:30px;
+}
+
+.search input{
+    width:300px;
+    padding:10px;
+    border-radius:5px;
+    border:none;
+}
+
+.movies{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#222;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.rating{
+    color:gold;
+    margin:10px 0;
+}
+
+button{
+    background:#ff4444;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff2222;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1f1f1f;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🎬 Movie Review</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Movies</a>
+        <a href="#">Reviews</a>
+        <a href="#">Login</a>
+    </nav>
+</header>
+
+<div class="search">
+    <input type="text" placeholder="Search Movies...">
+</div>
+
+<section class="movies">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350" alt="Movie">
+
+<div class="card-content">
+<h2>Avengers: Endgame</h2>
+
+<p>
+The epic conclusion to the Infinity Saga with action,
+emotion, and unforgettable moments.
+</p>
+
+<div class="rating">
+⭐⭐⭐⭐⭐ (4.9/5)
+</div>
+
+<button>Read Review</button>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350" alt="Movie">
+
+<div class="card-content">
+<h2>Interstellar</h2>
+
+<p>
+A mind-bending science fiction masterpiece directed by Christopher Nolan.
+</p>
+
+<div class="rating">
+⭐⭐⭐⭐⭐ (4.8/5)
+</div>
+
+<button>Read Review</button>
+
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350" alt="Movie">
+
+<div class="card-content">
+<h2>Joker</h2>
+
+<p>
+A psychological drama featuring Joaquin Phoenix's Oscar
